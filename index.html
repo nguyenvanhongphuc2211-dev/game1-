@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Puzzle Game</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <button class="btn-start">Bắt đầu</button>
+
+        <div class="main-content">
+            <div class="game-board">
+                <div class="tile">1</div>
+                <div class="tile">2</div>
+                <div class="tile">3</div>
+                <div class="tile">4</div>
+                <div class="tile">5</div>
+                <div class="tile">6</div>
+                <div class="tile">7</div>
+                <div class="tile">8</div>
+                <div class="tile">9</div>
+                <div class="tile">10</div>
+                <div class="tile">11</div>
+                <div class="tile empty"></div>
+            </div>
+
+            <div class="sidebar">
+                <div class="timer-box">
+                    <h3>Đồng Hồ</h3>
+                    <p>00:00</p>
+                </div>
+
+                <div class="guide-box">
+                    <h3>Hướng Dẫn Di Chuyển</h3>
+                    <div class="control-grid">
+                        <button class="control-btn up">↑</button>
+                        <button class="control-btn left">←</button>
+                        <button class="control-btn down">↓</button>
+                        <button class="control-btn right">→</button>
+                        <button class="control-btn w">W</button>
+                        <button class="control-btn a">A</button>
+                        <button class="control-btn s">S</button>
+                        <button class="control-btn d">D</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="history-section">
+            <h2>Lịch Sử Lượt Chơi</h2>
+            <table class="history-table">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Bước đi</th>
+                        <th>Thời Gian</th>
+                    </tr>
+                </thead>
+                <tbody id="historyTable"></tbody>
+            </table>
+        </div>
+
+        <div class="win-overlay" id="winMessage">
+            <div class="win-box">
+                <p>YOU WIN!</p>
+                <button class="btn-replay" id="replayBtn">Chơi lại</button>
+            </div>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
